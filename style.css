@@ -1,0 +1,136 @@
+/* Fuente */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: background-image 0.5s ease-in-out;
+}
+
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, #44528f, #d89a8f);
+    height: 100vh;
+    padding: 25px 0;
+    position: fixed;
+    color: #fff;
+    box-shadow: 3px 0 12px rgba(0,0,0,0.15);
+}
+
+.logo {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Lista menú */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li a {
+    display: block;
+    padding: 14px 25px;
+    font-size: 17px;
+    color: #fafafa;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+    border-left: 4px solid transparent;
+}
+
+/* Hover */
+.sidebar li a:hover {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border-left: 4px solid #296ec9;
+}
+
+
+.sidebar li a.active {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border-left: 4px solid #29c9c9;
+    font-weight: bold;
+}
+
+/* Contenido */
+.contenedor {
+    margin-left: 260px;
+    padding: 40px;
+}
+
+/* Tarjeta */
+.card {
+    background: rgba(255,255,255,0.85); 
+    backdrop-filter: blur(4px);        
+    padding: 30px;
+    border-radius: 14px;
+    max-width: 700px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    animation: fadeIn 0.5s ease;
+}
+
+
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    border-radius: 14px;
+    z-index: 1;
+}
+
+
+.card * {
+    position: relative;
+    z-index: 2;
+    color: #fff; 
+}
+
+
+h2 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+h3 {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+p {
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#precio {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #56939e; /* azul elegante */
+    margin: 20px 0;
+    padding: 10px 20px;
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    letter-spacing: 1px;
+    backdrop-filter: blur(4px);
+}
+
+
+/* Animación */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
